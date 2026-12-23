@@ -104,6 +104,18 @@
         "alt_pricing": "Pricing table with annual billing selected",
         "alt_dialog": "Demo request dialog",
         "alt_mobile": "Nexus on a phone"
+      },
+      "portfolio_terminal": {
+        "desc": "My portfolio as a fake operating system: it boots, logs in as root and drops you into a terminal where you can explore my projects, experience and contact info with shell commands or just by clicking.",
+        "h1": "A real-feeling shell: virtual filesystem, command chaining, zsh-style errors and history navigation",
+        "h2": "Bilingual (English/Spanish) with 4 color themes, fully usable by click for visitors who'd rather not type",
+        "h3": "Pure JavaScript shell core with no Vue or DOM dependency, kept small, fast and easy to test",
+        "h4": "Unit tests (Vitest) and end-to-end tests (Playwright) on desktop and mobile, running in GitHub Actions CI",
+        "alt_demo": "Animated demo: boot, projects, screenshot gallery, theme switch and the matrix easter egg",
+        "alt_home": "leonel-os boot screen and system banner",
+        "alt_gallery": "Full-screen, keyboard-accessible project image viewer",
+        "alt_mobile_home": "leonel-os home screen on a phone",
+        "alt_mobile_projects": "Projects listing navigated on a phone"
       }
     },
     "items": {

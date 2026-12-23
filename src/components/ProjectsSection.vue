@@ -74,6 +74,11 @@ import nexusHero from '../assets/img/projects/nexus/hero.jpg'
 import nexusPricing from '../assets/img/projects/nexus/pricing.jpg'
 import nexusDialog from '../assets/img/projects/nexus/dialog.jpg'
 import nexusMobile from '../assets/img/projects/nexus/mobile.jpg'
+import terminalDemo from '../assets/img/projects/portfolio-terminal/demo.gif'
+import terminalHome from '../assets/img/projects/portfolio-terminal/home.jpg'
+import terminalGallery from '../assets/img/projects/portfolio-terminal/gallery.jpg'
+import terminalMobileHome from '../assets/img/projects/portfolio-terminal/mobile-home.jpg'
+import terminalMobileProjects from '../assets/img/projects/portfolio-terminal/mobile-projects.jpg'
 
 const { t } = useI18n()
 const sectionRef = ref(null)
@@ -139,6 +144,27 @@ const featured = [
     ],
     demo: 'https://nexus.leonelrosado.dev',
     repo: 'https://github.com/LeonelRosado2407/Nexus-Landing-Page',
+  },
+  {
+    id: 'portfolio-terminal',
+    title: 'Portfolio Terminal',
+    desc: () => t('projects.featured.portfolio_terminal.desc'),
+    highlights: [
+      () => t('projects.featured.portfolio_terminal.h1'),
+      () => t('projects.featured.portfolio_terminal.h2'),
+      () => t('projects.featured.portfolio_terminal.h3'),
+      () => t('projects.featured.portfolio_terminal.h4'),
+    ],
+    stack: ['Vue 3', 'Vite 5', 'Tailwind CSS 3', 'vue-i18n', 'Vitest', 'Playwright'],
+    images: [
+      { src: terminalDemo,            alt: () => t('projects.featured.portfolio_terminal.alt_demo'),             width: 960, height: 600 },
+      { src: terminalHome,            alt: () => t('projects.featured.portfolio_terminal.alt_home'),            ...desktop },
+      { src: terminalGallery,         alt: () => t('projects.featured.portfolio_terminal.alt_gallery'),         ...desktop },
+      { src: terminalMobileHome,      alt: () => t('projects.featured.portfolio_terminal.alt_mobile_home'),     ...mobile },
+      { src: terminalMobileProjects,  alt: () => t('projects.featured.portfolio_terminal.alt_mobile_projects'), ...mobile },
+    ],
+    demo: 'https://os.leonelrosado.dev',
+    repo: 'https://github.com/LeonelRosado2407/portfolio-terminal',
   },
 ]
 

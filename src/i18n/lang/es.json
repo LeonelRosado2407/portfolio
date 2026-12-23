@@ -104,6 +104,18 @@
         "alt_pricing": "Tabla de precios con facturación anual",
         "alt_dialog": "Diálogo para solicitar una demo",
         "alt_mobile": "Nexus en el celular"
+      },
+      "portfolio_terminal": {
+        "desc": "Mi portafolio como un sistema operativo falso: arranca, inicia sesión como root y te deja en una terminal donde puedes explorar mis proyectos, experiencia y contacto con comandos de shell o simplemente dando clic.",
+        "h1": "Shell con sensación real: filesystem virtual, encadenado de comandos, errores estilo zsh y navegación de historial",
+        "h2": "Bilingüe (inglés/español) con 4 temas de color, totalmente usable a clics para quien prefiera no escribir",
+        "h3": "Núcleo del shell en JavaScript puro, sin dependencia de Vue ni del DOM, pequeño, rápido y fácil de testear",
+        "h4": "Pruebas unitarias (Vitest) y end-to-end (Playwright) en desktop y mobile, corriendo en CI con GitHub Actions",
+        "alt_demo": "Demo animado: arranque, proyectos, galería de capturas, cambio de tema y el easter egg de matrix",
+        "alt_home": "Pantalla de arranque y banner del sistema de leonel-os",
+        "alt_gallery": "Visor de imágenes de proyecto en pantalla completa, accesible por teclado",
+        "alt_mobile_home": "Pantalla de inicio de leonel-os en el celular",
+        "alt_mobile_projects": "Listado de proyectos navegado desde el celular"
       }
     },
     "items": {
