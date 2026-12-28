@@ -1,7 +1,6 @@
 {
   "nav": {
-    "about": "About",
-    "projects": "Projects",
+    "projects": "Work",
     "services": "Services",
     "contact": "Contact",
     "theme_to_dark": "Switch to dark theme",
@@ -9,186 +8,193 @@
     "lang_toggle": "Cambiar idioma a español",
     "menu_open": "Open menu",
     "menu_close": "Close menu",
-    "skills": "Skills"
+    "process": "How it works"
+  },
+  "whatsapp": {
+    "cta": "Message me on WhatsApp",
+    "short": "WhatsApp",
+    "general": "Hi Leonel, I want a website for my business.",
+    "preview": "Hi Leonel, I want a website for my business: {name} ({type})."
   },
   "hero": {
-    "open_to_projects": "OPEN TO FREELANCE PROJECTS",
-    "title_1": "Full-Stack",
-    "title_2": "Developer",
-    "title_3": "focused on interfaces",
-    "description": "I'm Leonel Rosado, a full-stack developer from Mérida, México with 3+ years of professional experience building business systems, payment flows and web platforms. I work with PHP/Laravel and Node/Express on the backend and Vue 3 and React on the frontend, where I care most about clean, fast and accessible interfaces.",
-    "btn_wacth_my_work": "See my work",
-    "btn_get_in_touch": "Get in touch",
-    "btn_cv": "Download CV",
-    "experience": "Years of Experience",
-    "professional_role": "Professional Roles",
-    "projects_delivered": "Projects Delivered",
-    "response_time": "Response Time",
-    "core_stack": "Core Stack"
+    "eyebrow": "Web developer in Mérida · Freelance",
+    "title": "Your business,",
+    "title_mark": "with its own website.",
+    "description": "I'm Leonel Rosado. I design and build websites for repair shops, cafés, clinics and businesses like yours: they look good on a phone and your customers can message you in one tap.",
+    "btn_work": "See my work"
   },
-  "about": {
-    "title": "About me",
-    "title_2": "Experience",
-    "subtitle": "Building web experiences that",
-    "subtitle_2": "actually work",
-    "bio_1": "I'm a full-stack software engineer based in Mérida, México, with a strong focus on the frontend. My degree in Virtual Environments and Digital Business (2025) gives me a broader view of how technology drives real business outcomes, not just how to write code.",
-    "bio_2": "For 3+ years I've built ERPs, accounts-receivable systems, client portals, embedded e-commerce widgets and card payment flows, always in collaborative teams working with Scrum.",
-    "bio_3": "I also take on freelance projects. I work autonomously, communicate proactively, and bring the same attention to detail from my professional work to every client engagement.",
-    "experiences": {
-      "experience_1": {
-        "period": "MAY 2023 - DEC 2023",
-        "position": "Web Developer Intern",
-        "company": "Netlancers",
-        "description": "Built the complete Expenses module of an ERP and contributed to the custom Accounts Receivable system and its customer portal."
+  "preview": {
+    "label": "Try it: what's your business called?",
+    "type_label": "What does it do?",
+    "cta": "I want one like this",
+    "note": "A rough sketch to give you an idea. Your site gets designed with you.",
+    "screen_label": "Sketch of the website for {name}",
+    "contact": "Message us",
+    "hours": "Open today · 9:00 – 19:00",
+    "types": {
+      "workshop": {
+        "name": "Repair shop",
+        "example": "Beto's Garage",
+        "headline": "Your car, ready with no surprises",
+        "item_1": "Brakes and suspension",
+        "item_2": "Tune-up and oil"
       },
-      "experience_2": {
-        "period": "APR 2024 - OCT 2024",
-        "position": "Junior Web Developer",
-        "company": "Netlancers",
-        "description": "Worked on an Accounts Receivable system for a real estate company's contracts and payments, and built its customer portal with PayPal payments."
+      "cafe": {
+        "name": "Café",
+        "example": "Ceiba Coffee",
+        "headline": "Fresh coffee around the corner",
+        "item_1": "Drinks",
+        "item_2": "House desserts"
       },
-      "experience_3": {
-        "period": "JAN 2025 - DEC 2025",
-        "position": "Software Engineer",
-        "company": "Intersoft",
-        "description": "Led the full redesign of “Ecom”, a widget embedded via iframe in external web apps, and redesigned “Tire Access”, an embedded e-commerce, improving responsiveness, UI and UX."
+      "clinic": {
+        "name": "Clinic",
+        "example": "Dr. Pech's Clinic",
+        "headline": "Book without calling",
+        "item_1": "General visit",
+        "item_2": "Cleaning and check-up"
       },
-      "experience_4": {
-        "period": "JAN 2026 - PRESENT",
-        "position": "Software Engineer",
-        "company": "Tire Base",
-        "description": "Built Recurrent Payment, a complete credit and debit card payment gateway, plus Surcharge and Dual Pricing for the POS system. Ongoing support and improvements to the card payments module."
+      "salon": {
+        "name": "Salon",
+        "example": "Lucía's Salon",
+        "headline": "Your next cut, booked",
+        "item_1": "Cut and style",
+        "item_2": "Color and nails"
+      },
+      "shop": {
+        "name": "Store",
+        "example": "Patio Flowers",
+        "headline": "Order from your phone",
+        "item_1": "Catalog",
+        "item_2": "Home delivery"
       }
-    }
-  },
-  "skills": {
-    "label": "SKILLS",
-    "title": "Tools I work with",
-    "groups": {
-      "frontend": "Frontend",
-      "backend": "Backend",
-      "testing": "Testing & quality",
-      "tools": "Tools & workflow"
     }
   },
   "projects": {
-    "label": "FEATURED WORK",
-    "title": "Projects I've built",
-    "personal_label": "Personal projects",
-    "client_label": "Professional experience",
-    "private_note": "Client project · private code",
-    "my_role": "My role:",
+    "label": "My work",
+    "title": "What I've been building",
+    "intro": "Open them on your phone and try them.",
     "featured": {
-      "personal_tag": "Personal project",
-      "btn_demo": "View demo",
-      "btn_code": "Code",
+      "btn_demo": "Visit site",
+      "btn_progress": "See progress",
       "thumb_label": "Show image {n}",
+      "wip": "In development",
+      "demo_tag": "Demo · fictional business",
+      "torque": {
+        "desc": "My current project: a platform where an auto repair shop builds its own site, picks a template, adds services and photos, and publishes it. I'm still finishing it.",
+        "h1": "Five templates for different kinds of shops",
+        "h2": "WhatsApp and call buttons always in sight",
+        "h3": "The owner updates services, prices and hours without coding",
+        "alt_turbo": "Turbo template: dark background with a large headline",
+        "alt_espejo": "Torque Espejo template",
+        "alt_vecino": "Vecino template: neighborhood shop in light tones",
+        "alt_precision": "Torque Precisión template",
+        "alt_ruta": "Torque Ruta template"
+      },
       "dulce": {
-        "desc": "Website and online menu for a (fictional) Mexican café and bakery: browse 33 products, search, save favorites and see whether it's open right now, all from your phone.",
-        "h1": "Accent-insensitive search with filters stored in the URL (shareable and back-button friendly)",
-        "h2": "Persistent favorites with Pinia + localStorage and a dedicated filter",
-        "h3": "Accessible lightbox, keyboard navigation and prefers-reduced-motion support",
-        "h4": "Unit tests (Vitest) and end-to-end tests (Playwright) running in GitHub Actions CI",
         "alt_home": "Dulce Tentación home page",
         "alt_menu": "Online menu grouped by category",
         "alt_search": "Menu search on a phone",
-        "alt_lightbox": "Product photo lightbox on a phone"
+        "alt_lightbox": "Product photo lightbox on a phone",
+        "desc": "Website and online menu for a café and bakery. Customers see what's available, what it costs and whether it's open right now.",
+        "h1": "Menu search that works with or without accents",
+        "h2": "Each customer can save favorites",
+        "h3": "Designed for phones first"
       },
       "nexus": {
-        "desc": "Marketing landing page for a fictional SaaS product, built to be fast and accessible by default: static HTML, a few tiny scripts and nothing else.",
-        "h1": "Lighthouse 100 in all four categories, with budgets enforced in CI",
-        "h2": "WCAG 2.1 AA audited automatically with axe-core",
-        "h3": "Progressive enhancement: everything is visible and usable without JavaScript",
-        "h4": "Native dialog demo form with validation and loading, success and error states, plus an accessible billing toggle",
         "alt_hero": "Nexus landing page hero",
         "alt_pricing": "Pricing table with annual billing selected",
         "alt_dialog": "Demo request dialog",
-        "alt_mobile": "Nexus on a phone"
+        "alt_mobile": "Nexus on a phone",
+        "desc": "A product landing page: it explains what the product is, shows the plans and lets visitors request a demo.",
+        "h1": "Loads very fast, on mobile data too",
+        "h2": "Easy to read and use for anyone",
+        "h3": "A form to receive requests"
       },
-      "portfolio_terminal": {
-        "desc": "My portfolio as a fake operating system: it boots, logs in as root and drops you into a terminal where you can explore my projects, experience and contact info with shell commands or just by clicking.",
-        "h1": "A real-feeling shell: virtual filesystem, command chaining, zsh-style errors and history navigation",
-        "h2": "Bilingual (English/Spanish) with 4 color themes, fully usable by click for visitors who'd rather not type",
-        "h3": "Pure JavaScript shell core with no Vue or DOM dependency, kept small, fast and easy to test",
-        "h4": "Unit tests (Vitest) and end-to-end tests (Playwright) on desktop and mobile, running in GitHub Actions CI",
-        "alt_demo": "Animated demo: boot, projects, screenshot gallery, theme switch and the matrix easter egg",
-        "alt_home": "leonel-os boot screen and system banner",
-        "alt_gallery": "Full-screen, keyboard-accessible project image viewer",
-        "alt_mobile_home": "leonel-os home screen on a phone",
-        "alt_mobile_projects": "Projects listing navigated on a phone"
-      }
-    },
-    "items": {
-      "project_1": {
-        "title": "Recurring Payments & POS Pricing",
-        "kind": "Payments",
-        "desc": "A complete payment gateway for recurring credit and debit card charges, plus Surcharge and Dual Pricing options in the point-of-sale system to expand in-terminal payment choices.",
-        "role": "Implemented the Recurrent Payment gateway and the Surcharge / Dual Pricing features; ongoing support of the card payments module."
+      "apiario": {
+        "desc": "A site for a family apiary selling pure honey: it tells their story, shows the jar sizes with prices and explains how honey gets from the hive to the table.",
+        "h1": "Products with prices in plain sight",
+        "h2": "The process explained in four steps",
+        "h3": "Reads well on a phone",
+        "alt_home": "Apiario Adonai home: pure honey, the way nature makes it",
+        "alt_miel": "The three honey jar sizes with prices",
+        "alt_proceso": "From the hive to your table in four steps",
+        "alt_mobile": "Apiario Adonai on a phone"
       },
-      "project_2": {
-        "title": "Embedded E-commerce Redesign (Ecom & Tire Access)",
-        "kind": "Redesign",
-        "desc": "Full redesign of two products embedded via iframe in external web applications: the “Ecom” widget and the “Tire Access” e-commerce, focused on responsiveness, UI and UX.",
-        "role": "Led the Ecom redesign and redesigned Tire Access end to end on the frontend."
-      },
-      "project_3": {
-        "title": "Accounts Receivable & Customer Portal",
-        "kind": "Finance · Portal",
-        "desc": "Accounts Receivable system to manage a real estate company's contracts and payments, extended with a customer portal where clients check their account and pay online through PayPal.",
-        "role": "Contributed to the AR system and built the customer portal, including the PayPal payment integration."
-      },
-      "project_4": {
-        "title": "ERP Expenses Module",
-        "kind": "ERP",
-        "desc": "Complete Expenses module for a custom ERP, adding new operational features to record and control company spending inside the existing system.",
-        "role": "Built the module end to end during my internship, from the views to the business logic."
-      }
+      "own_demo_tag": "Demo"
     }
   },
   "services": {
-    "label": "WHAT I OFFER",
-    "title": "How I can help",
+    "label": "Services",
+    "title": "What I can do for your business",
     "items": {
-      "service_1": {
-        "title": "Frontend development",
-        "desc": "Custom UI implementation with React or Vue.js 3. Clean, component-based code that's readable, maintainable, and easy for your team to extend."
+      "site": {
+        "title": "A website for your business",
+        "desc": "Who you are, what you offer, where you are and when you open, with a button straight to your WhatsApp."
       },
-      "service_2": {
-        "title": "Responsive UI & redesigns",
-        "desc": "Make your existing app look and feel great on any screen. I audit layouts, modernize design, and improve usability without breaking what already works."
+      "catalog": {
+        "title": "Online menu or catalog",
+        "desc": "Your products with photos and prices in one link you can share or turn into a QR code."
       },
-      "service_3": {
-        "title": "Web apps & client portals",
-        "desc": "Business tools, dashboards, and portals built from scratch. I have direct professional experience with these systems and can deliver them reliably."
+      "search": {
+        "title": "Ready for Google",
+        "desc": "Clear text, fast loading and your business details set up so search engines can read them."
       },
-      "service_4": {
-        "title": "PHP / Laravel & Node.js backends",
-        "desc": "Full-stack when you need it. I build and connect Laravel or Express APIs, MySQL databases, authentication and payment integrations (cards, PayPal) to power your frontend."
+      "custom": {
+        "title": "Custom systems",
+        "desc": "Bookings, online payments, a customer portal or a dashboard to run your operation."
       }
     }
   },
+  "process": {
+    "label": "How it works",
+    "title": "From first chat to your published site",
+    "steps": {
+      "talk": {
+        "title": "We talk",
+        "desc": "You tell me what your business does and what you want. I tell you what fits and what it would cost."
+      },
+      "design": {
+        "title": "You see the design",
+        "desc": "Before any code, I show you how it will look so you can ask for changes."
+      },
+      "build": {
+        "title": "I build it",
+        "desc": "I send you progress you can open on your phone."
+      },
+      "launch": {
+        "title": "It goes live",
+        "desc": "It gets published at your own address and I show you how to share it."
+      }
+    }
+  },
+  "about": {
+    "label": "About me",
+    "title": "You talk to the person who builds it",
+    "bio_1": "I'm Leonel Rosado, a software engineer in Mérida. I have 3+ years of professional experience building business systems: card payments, accounts receivable, customer portals and online stores.",
+    "bio_2": "As a freelancer I take your project from start to finish, and you deal with me directly, with no middlemen.",
+    "facts": {
+      "base": "Mérida, Yucatán · remote too",
+      "reply": "I reply within 24 hours",
+      "lang": "Spanish and English"
+    }
+  },
   "contact": {
-    "label": "GET IN TOUCH",
-    "title": "Let's build something together",
-    "description": "I'm currently available for freelance projects — short or long term. Whether you have a detailed brief or just an early idea, reach out and I'll respond within 24 hours.",
-    "btn_email": "Send me an email →",
-    "btn_cv": "Download CV ↓",
+    "label": "Contact",
+    "title": "Tell me about your business",
+    "description": "An idea is enough. Write to me and I'll reply within 24 hours.",
     "items": {
       "email": "Email",
-      "phone": "Phone / WhatsApp",
       "location": "Location",
-      "github": "GitHub",
-      "linkedin": "LinkedIn",
-      "location_value": "Mérida, Yucatán · Remote worldwide"
+      "location_value": "Mérida, Yucatán · Remote"
     },
     "form": {
-      "title": "Or send me a message",
+      "title": "Or leave me a message",
       "name": "Name",
       "email": "Email",
       "message": "Message",
       "placeholder_name": "Your name",
-      "placeholder_email": "name{'@'}company.com",
-      "placeholder_message": "Tell me about your project…",
+      "placeholder_email": "name{'@'}mail.com",
+      "placeholder_message": "Tell me what your business does…",
       "submit": "Send message",
       "sending": "Sending…",
       "success": "Thanks! Your message was sent. I'll reply within 24 hours.",
@@ -197,6 +203,8 @@
     }
   },
   "footer": {
-    "copyright": "© {year} Leonel Rosado · Full-Stack Developer · Mérida, México"
+    "copyright": "© {year} Leonel Rosado · Websites from Mérida, México",
+    "recruiters": "Hiring?",
+    "cv": "Download CV"
   }
 }

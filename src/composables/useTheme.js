@@ -1,7 +1,7 @@
 import { ref } from 'vue'
 
 const STORAGE_KEY = 'theme'
-const THEME_COLORS = { light: '#f5f3ef', dark: '#151311' }
+const THEME_COLORS = { light: '#f8f9f6', dark: '#0d1222' }
 
 const isDark = ref(false)
 let initialized = false

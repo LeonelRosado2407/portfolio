@@ -1,7 +1,6 @@
 {
   "nav": {
-    "about": "Acerca de",
-    "projects": "Proyectos",
+    "projects": "Trabajo",
     "services": "Servicios",
     "contact": "Contacto",
     "theme_to_dark": "Cambiar a tema oscuro",
@@ -9,186 +8,193 @@
     "lang_toggle": "Switch language to English",
     "menu_open": "Abrir menú",
     "menu_close": "Cerrar menú",
-    "skills": "Habilidades"
+    "process": "Cómo trabajamos"
+  },
+  "whatsapp": {
+    "cta": "Escríbeme por WhatsApp",
+    "short": "WhatsApp",
+    "general": "Hola Leonel, quiero una página web para mi negocio.",
+    "preview": "Hola Leonel, quiero una página para mi negocio: {name} ({type})."
   },
   "hero": {
-    "open_to_projects": "ABIERTO A PROYECTOS FREELANCE",
-    "title_1": "Desarrollador",
-    "title_2": "Full-Stack",
-    "title_3": "con enfoque en interfaces",
-    "description": "Soy Leonel Rosado, desarrollador full-stack de Mérida, México, con más de 3 años de experiencia profesional construyendo sistemas de negocio, flujos de pago y plataformas web. Trabajo con PHP/Laravel y Node/Express en el backend, y con Vue 3 y React en el frontend, que es donde más me enfoco: interfaces limpias, rápidas y accesibles.",
-    "btn_wacth_my_work": "Ver mi trabajo",
-    "btn_get_in_touch": "Ponerme en contacto",
-    "btn_cv": "Descargar CV",
-    "experience": "Años de Experiencia",
-    "professional_role": "Roles Profesionales",
-    "projects_delivered": "Proyectos Entregados",
-    "response_time": "Tiempo de Respuesta",
-    "core_stack": "Stack Principal"
+    "eyebrow": "Desarrollador web en Mérida · Freelance",
+    "title": "Tu negocio,",
+    "title_mark": "con su propia página.",
+    "description": "Soy Leonel Rosado. Diseño y programo sitios web para talleres, cafeterías, consultorios y negocios como el tuyo: que se vean bien en el celular y que tus clientes te escriban en un toque.",
+    "btn_work": "Ver mi trabajo"
   },
-  "about": {
-    "title": "Acerca de mí",
-    "title_2": "Experiencia",
-    "subtitle": "Construyendo experiencias web que realmente",
-    "subtitle_2": "funcionan",
-    "bio_1": "Soy ingeniero de software full-stack con base en Mérida, México, y un enfoque fuerte en el frontend. Mi ingeniería en Entornos Virtuales y Negocios Digitales (2025) me da una visión más amplia de cómo la tecnología impulsa resultados de negocio reales, no solo de cómo escribir código.",
-    "bio_2": "En más de 3 años he construido ERPs, sistemas de cuentas por cobrar, portales de clientes, widgets de e-commerce embebidos y flujos de pago con tarjeta, siempre en equipos colaborativos trabajando con Scrum.",
-    "bio_3": "También tomo proyectos freelance. Trabajo de forma autónoma, me comunico de manera proactiva y aplico el mismo nivel de atención al detalle de mi trabajo profesional en cada proyecto con clientes.",
-    "experiences": {
-      "experience_1": {
-        "period": "MAY 2023 - DIC 2023",
-        "position": "Becario Desarrollador Web",
-        "company": "Netlancers",
-        "description": "Desarrollé el módulo completo de Gastos de un ERP y contribuí al sistema de Cuentas por Cobrar a medida y a su portal de clientes."
+  "preview": {
+    "label": "Pruébalo: ¿cómo se llama tu negocio?",
+    "type_label": "¿A qué se dedica?",
+    "cta": "Quiero una así",
+    "note": "Es un boceto para que te des una idea. Tu página se diseña contigo.",
+    "screen_label": "Boceto de la página de {name}",
+    "contact": "Escríbenos",
+    "hours": "Abierto hoy · 9:00 – 19:00",
+    "types": {
+      "workshop": {
+        "name": "Taller",
+        "example": "Taller Don Beto",
+        "headline": "Tu auto, listo y sin sorpresas",
+        "item_1": "Frenos y suspensión",
+        "item_2": "Afinación y aceite"
       },
-      "experience_2": {
-        "period": "ABR 2024 - OCT 2024",
-        "position": "Programador Jr. Desarrollo Web",
-        "company": "Netlancers",
-        "description": "Participé en el sistema de Cuentas por Cobrar de una inmobiliaria para gestionar contratos y pagos, y desarrollé su portal de clientes con pagos vía PayPal."
+      "cafe": {
+        "name": "Cafetería",
+        "example": "Café La Ceiba",
+        "headline": "Café recién hecho, a la vuelta",
+        "item_1": "Bebidas",
+        "item_2": "Postres de la casa"
       },
-      "experience_3": {
-        "period": "ENE 2025 - DIC 2025",
-        "position": "Ingeniero de Software",
-        "company": "Intersoft",
-        "description": "Lideré el rediseño completo de “Ecom”, un widget embebido vía iframe en aplicaciones externas, y rediseñé “Tire Access”, un e-commerce embebido, mejorando responsividad, UI y UX."
+      "clinic": {
+        "name": "Consultorio",
+        "example": "Consultorio Dra. Pech",
+        "headline": "Agenda tu cita sin llamar",
+        "item_1": "Consulta general",
+        "item_2": "Limpieza y revisión"
       },
-      "experience_4": {
-        "period": "ENE 2026 - ACTUALIDAD",
-        "position": "Ingeniero de Software",
-        "company": "Tire Base",
-        "description": "Implementé Recurrent Payment, una pasarela de pago completa para tarjetas de crédito y débito, además de Surcharge y Dual Pricing en el sistema POS. Soporte continuo y mejoras al módulo de pagos con tarjeta."
+      "salon": {
+        "name": "Estética",
+        "example": "Estética Lucía",
+        "headline": "Tu próximo corte, apartado",
+        "item_1": "Corte y peinado",
+        "item_2": "Color y uñas"
+      },
+      "shop": {
+        "name": "Tienda",
+        "example": "Florería El Patio",
+        "headline": "Haz tu pedido desde el celular",
+        "item_1": "Catálogo",
+        "item_2": "Entregas a domicilio"
       }
-    }
-  },
-  "skills": {
-    "label": "HABILIDADES",
-    "title": "Con qué trabajo",
-    "groups": {
-      "frontend": "Frontend",
-      "backend": "Backend",
-      "testing": "Testing y calidad",
-      "tools": "Herramientas y forma de trabajo"
     }
   },
   "projects": {
-    "label": "TRABAJO DESTACADO",
-    "title": "Proyectos que he construido",
-    "personal_label": "Proyectos personales",
-    "client_label": "Experiencia profesional",
-    "private_note": "Proyecto de cliente · código privado",
-    "my_role": "Mi rol:",
+    "label": "Mi trabajo",
+    "title": "Lo que estoy construyendo",
+    "intro": "Puedes abrirlos desde tu celular y probarlos.",
     "featured": {
-      "personal_tag": "Proyecto personal",
-      "btn_demo": "Ver demo",
-      "btn_code": "Código",
+      "btn_demo": "Ver sitio",
+      "btn_progress": "Ver avance",
       "thumb_label": "Mostrar imagen {n}",
+      "wip": "En desarrollo",
+      "demo_tag": "Demo · negocio ficticio",
+      "torque": {
+        "desc": "Mi proyecto actual: una plataforma para que un taller mecánico arme su propia página, elija una plantilla, agregue sus servicios y fotos, y la publique. Todavía lo estoy terminando.",
+        "h1": "Cinco plantillas para distintos tipos de taller",
+        "h2": "Botones de WhatsApp y llamada a la vista",
+        "h3": "El dueño cambia sus servicios, precios y horarios sin saber programar",
+        "alt_turbo": "Plantilla Turbo: fondo oscuro con título grande",
+        "alt_espejo": "Plantilla Espejo de Torque",
+        "alt_vecino": "Plantilla Vecino: taller de colonia en tonos claros",
+        "alt_precision": "Plantilla Precisión de Torque",
+        "alt_ruta": "Plantilla Ruta de Torque"
+      },
       "dulce": {
-        "desc": "Sitio web y menú en línea para una cafetería-pastelería mexicana (ficticia): 33 productos, búsqueda, favoritos y si está abierto ahora mismo, todo desde el celular.",
-        "h1": "Búsqueda sin acentos con filtros guardados en la URL (se pueden compartir y sobreviven al botón de atrás)",
-        "h2": "Favoritos persistentes con Pinia + localStorage y filtro dedicado",
-        "h3": "Lightbox accesible, navegación con teclado y soporte de prefers-reduced-motion",
-        "h4": "Pruebas unitarias (Vitest) y end-to-end (Playwright) corriendo en CI con GitHub Actions",
         "alt_home": "Página de inicio de Dulce Tentación",
         "alt_menu": "Menú en línea agrupado por categoría",
         "alt_search": "Búsqueda en el menú desde el celular",
-        "alt_lightbox": "Lightbox de fotos de producto en el celular"
+        "alt_lightbox": "Lightbox de fotos de producto en el celular",
+        "desc": "Página y menú en línea para una cafetería-pastelería. Tus clientes ven qué hay, cuánto cuesta y si está abierto en ese momento.",
+        "h1": "Menú con buscador que funciona con o sin acentos",
+        "h2": "Cada cliente guarda sus favoritos",
+        "h3": "Pensado primero para el celular"
       },
       "nexus": {
-        "desc": "Landing page para un producto SaaS ficticio, hecha para ser rápida y accesible por defecto: HTML estático, unos cuantos scripts pequeños y nada más.",
-        "h1": "Lighthouse 100 en las cuatro categorías, con presupuestos que se validan en CI",
-        "h2": "WCAG 2.1 AA auditado automáticamente con axe-core",
-        "h3": "Progressive enhancement: todo se ve y funciona sin JavaScript",
-        "h4": "Formulario de demo en un dialog nativo con validación y estados de carga, éxito y error, más un selector de precios accesible",
         "alt_hero": "Hero de la landing page de Nexus",
         "alt_pricing": "Tabla de precios con facturación anual",
         "alt_dialog": "Diálogo para solicitar una demo",
-        "alt_mobile": "Nexus en el celular"
+        "alt_mobile": "Nexus en el celular",
+        "desc": "Página de presentación para un producto: explica qué es, muestra los planes y permite pedir una demostración.",
+        "h1": "Carga muy rápido, también con datos móviles",
+        "h2": "Fácil de leer y de usar para cualquier persona",
+        "h3": "Formulario para recibir solicitudes"
       },
-      "portfolio_terminal": {
-        "desc": "Mi portafolio como un sistema operativo falso: arranca, inicia sesión como root y te deja en una terminal donde puedes explorar mis proyectos, experiencia y contacto con comandos de shell o simplemente dando clic.",
-        "h1": "Shell con sensación real: filesystem virtual, encadenado de comandos, errores estilo zsh y navegación de historial",
-        "h2": "Bilingüe (inglés/español) con 4 temas de color, totalmente usable a clics para quien prefiera no escribir",
-        "h3": "Núcleo del shell en JavaScript puro, sin dependencia de Vue ni del DOM, pequeño, rápido y fácil de testear",
-        "h4": "Pruebas unitarias (Vitest) y end-to-end (Playwright) en desktop y mobile, corriendo en CI con GitHub Actions",
-        "alt_demo": "Demo animado: arranque, proyectos, galería de capturas, cambio de tema y el easter egg de matrix",
-        "alt_home": "Pantalla de arranque y banner del sistema de leonel-os",
-        "alt_gallery": "Visor de imágenes de proyecto en pantalla completa, accesible por teclado",
-        "alt_mobile_home": "Pantalla de inicio de leonel-os en el celular",
-        "alt_mobile_projects": "Listado de proyectos navegado desde el celular"
-      }
-    },
-    "items": {
-      "project_1": {
-        "title": "Pagos recurrentes y precios en POS",
-        "kind": "Pagos",
-        "desc": "Pasarela de pago completa para cobros recurrentes con tarjeta de crédito y débito, más opciones de Surcharge y Dual Pricing en el sistema de punto de venta para ampliar las formas de cobro en terminal.",
-        "role": "Implementé la pasarela Recurrent Payment y las funciones de Surcharge / Dual Pricing; doy soporte continuo al módulo de pagos con tarjeta."
+      "apiario": {
+        "desc": "Página para un apiario familiar de miel pura: cuenta su historia, muestra los tamaños con sus precios y explica cómo llega la miel del panal a la mesa.",
+        "h1": "Productos con precio a la vista",
+        "h2": "El proceso explicado en cuatro pasos",
+        "h3": "Se lee bien en el celular",
+        "alt_home": "Inicio de Apiario Adonai: miel pura, como la hace la naturaleza",
+        "alt_miel": "Los tres tamaños de miel con sus precios",
+        "alt_proceso": "Del panal a tu mesa, en cuatro pasos",
+        "alt_mobile": "Apiario Adonai en el celular"
       },
-      "project_2": {
-        "title": "Rediseño de e-commerce embebido (Ecom y Tire Access)",
-        "kind": "Rediseño",
-        "desc": "Rediseño completo de dos productos embebidos vía iframe en aplicaciones web externas: el widget “Ecom” y el e-commerce “Tire Access”, con foco en responsividad, UI y UX.",
-        "role": "Lideré el rediseño de Ecom y rediseñé Tire Access de punta a punta en el frontend."
-      },
-      "project_3": {
-        "title": "Cuentas por Cobrar y portal de clientes",
-        "kind": "Finanzas · Portal",
-        "desc": "Sistema de Cuentas por Cobrar para gestionar contratos y pagos de una inmobiliaria, extendido con un portal donde los clientes consultan su cuenta y pagan en línea con PayPal.",
-        "role": "Participé en el sistema de CxC y desarrollé el portal de clientes, incluida la integración de pagos con PayPal."
-      },
-      "project_4": {
-        "title": "Módulo de Gastos de ERP",
-        "kind": "ERP",
-        "desc": "Módulo completo de Gastos para un ERP a medida, con nuevas funcionalidades operativas para registrar y controlar los gastos de la empresa dentro del sistema.",
-        "role": "Desarrollé el módulo de punta a punta durante mi práctica, desde las vistas hasta la lógica de negocio."
-      }
+      "own_demo_tag": "Demo"
     }
   },
   "services": {
-    "label": "LO QUE OFREZCO",
-    "title": "Cómo puedo ayudarte",
+    "label": "Servicios",
+    "title": "Qué puedo hacer por tu negocio",
     "items": {
-      "service_1": {
-        "title": "Desarrollo frontend",
-        "desc": "Implementación de UI personalizada con React o Vue.js 3. Código limpio y basado en componentes, legible, mantenible y fácil de extender para tu equipo."
+      "site": {
+        "title": "La página de tu negocio",
+        "desc": "Quién eres, qué ofreces, dónde estás y a qué hora abres, con un botón directo a tu WhatsApp."
       },
-      "service_2": {
-        "title": "UI responsiva y rediseños",
-        "desc": "Haz que tu aplicación existente se vea y funcione bien en cualquier pantalla. Audito layouts, modernizo el diseño y mejoro la usabilidad sin romper lo que ya funciona."
+      "catalog": {
+        "title": "Menú o catálogo en línea",
+        "desc": "Tus productos con fotos y precios en un enlace que puedes compartir o poner en un código QR."
       },
-      "service_3": {
-        "title": "Aplicaciones web y portales",
-        "desc": "Herramientas de negocio, dashboards y portales construidos desde cero. Tengo experiencia profesional directa con estos sistemas y puedo entregarlos de manera confiable."
+      "search": {
+        "title": "Lista para Google",
+        "desc": "Textos claros, carga rápida y los datos de tu negocio bien puestos para que los buscadores los entiendan."
       },
-      "service_4": {
-        "title": "Backends con PHP / Laravel y Node.js",
-        "desc": "Full-stack cuando lo necesitas. Construyo y conecto APIs en Laravel o Express, bases de datos MySQL, autenticación e integraciones de pago (tarjetas, PayPal) para potenciar tu frontend."
+      "custom": {
+        "title": "Sistemas a la medida",
+        "desc": "Citas, pagos en línea, portal para tus clientes o un panel para controlar tu operación."
       }
     }
   },
+  "process": {
+    "label": "Cómo trabajamos",
+    "title": "De la primera plática a tu página publicada",
+    "steps": {
+      "talk": {
+        "title": "Platicamos",
+        "desc": "Me cuentas qué hace tu negocio y qué quieres lograr. Con eso te digo qué te conviene y cuánto costaría."
+      },
+      "design": {
+        "title": "Ves el diseño",
+        "desc": "Antes de programar, te enseño cómo se va a ver para que pidas cambios."
+      },
+      "build": {
+        "title": "La construyo",
+        "desc": "Te mando avances que puedes abrir en tu celular."
+      },
+      "launch": {
+        "title": "Se publica",
+        "desc": "Queda en línea con tu dirección y te explico cómo compartirla."
+      }
+    }
+  },
+  "about": {
+    "label": "Quién soy",
+    "title": "Hablas directo con quien la programa",
+    "bio_1": "Soy Leonel Rosado, ingeniero de software en Mérida. Tengo más de 3 años de experiencia profesional haciendo sistemas para empresas: cobros con tarjeta, cuentas por cobrar, portales de clientes y tiendas en línea.",
+    "bio_2": "Como freelance llevo tu proyecto de principio a fin, y todo lo que necesites lo tratas conmigo, sin intermediarios.",
+    "facts": {
+      "base": "Mérida, Yucatán · también a distancia",
+      "reply": "Respondo en menos de 24 horas",
+      "lang": "Español e inglés"
+    }
+  },
   "contact": {
-    "label": "CONTÁCTAME",
-    "title": "Construyamos algo juntos",
-    "description": "Actualmente estoy disponible para proyectos freelance — cortos o largos. Ya sea que tengas un brief detallado o solo una idea inicial, contáctame y responderé en menos de 24 horas.",
-    "btn_email": "Envíame un correo →",
-    "btn_cv": "Descargar CV ↓",
+    "label": "Contacto",
+    "title": "Cuéntame de tu negocio",
+    "description": "Con una idea basta. Escríbeme y te respondo en menos de 24 horas.",
     "items": {
       "email": "Correo",
-      "phone": "Teléfono / WhatsApp",
       "location": "Ubicación",
-      "github": "GitHub",
-      "linkedin": "LinkedIn",
-      "location_value": "Mérida, Yucatán · Remoto, en todo el mundo"
+      "location_value": "Mérida, Yucatán · Remoto"
     },
     "form": {
-      "title": "O mándame un mensaje",
+      "title": "O déjame un mensaje",
       "name": "Nombre",
       "email": "Correo",
       "message": "Mensaje",
       "placeholder_name": "Tu nombre",
-      "placeholder_email": "nombre{'@'}empresa.com",
-      "placeholder_message": "Cuéntame de tu proyecto…",
+      "placeholder_email": "nombre{'@'}correo.com",
+      "placeholder_message": "Cuéntame a qué se dedica tu negocio…",
       "submit": "Enviar mensaje",
       "sending": "Enviando…",
       "success": "¡Gracias! Tu mensaje se envió. Te respondo en menos de 24 horas.",
@@ -197,6 +203,8 @@
     }
   },
   "footer": {
-    "copyright": "© {year} Leonel Rosado · Desarrollador Full-Stack · Mérida, México"
+    "copyright": "© {year} Leonel Rosado · Sitios web en Mérida, México",
+    "recruiters": "¿Eres reclutador?",
+    "cv": "Descargar CV"
   }
 }

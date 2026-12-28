@@ -14,6 +14,10 @@
         </li>
       </ul>
       <div class="flex items-center gap-2">
+        <a :href="whatsappLink(t('whatsapp.general'))" target="_blank" rel="noopener" data-testid="whatsapp-nav"
+           class="hidden sm:inline-flex rounded-lg bg-accent-fill text-white text-sm font-semibold px-4 py-1.5 hover:bg-accent-dark transition-colors">
+          {{ t('whatsapp.short') }}
+        </a>
         <button type="button" @click="toggleLanguage" data-testid="lang-toggle"
                 :aria-label="t('nav.lang_toggle')"
                 class="text-xs uppercase tracking-widest hover:text-accent flex items-center gap-1 border border-ink/15 text-ink font-medium px-3 py-1 hover:border-accent transition-colors duration-200 rounded-lg">
@@ -54,6 +58,7 @@
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useTheme } from '../composables/useTheme'
+import { whatsappLink } from '../composables/useWhatsApp'
 
 const { t, locale } = useI18n()
 const { isDark, toggleTheme } = useTheme()
@@ -83,10 +88,9 @@ watch(locale, (value) => {
 }, { immediate: true })
 
 const links = [
-  { href: '#about',    label: () => t('nav.about')    },
-  { href: '#skills',   label: () => t('nav.skills')   },
   { href: '#projects', label: () => t('nav.projects') },
   { href: '#services', label: () => t('nav.services') },
+  { href: '#process',  label: () => t('nav.process')  },
   { href: '#contact',  label: () => t('nav.contact')  },
 ]
 

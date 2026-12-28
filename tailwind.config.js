@@ -10,14 +10,13 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        display: ['"Mozilla Text"', 'sans-serif'],
-        body: ['"Mozilla Text"', 'sans-serif'],
+        display: ['"Bricolage Grotesque"', 'sans-serif'],
+        body: ['"Instrument Sans"', 'sans-serif'],
       },
       colors: {
         accent: {
           DEFAULT: withAlpha('accent'),
           dark: withAlpha('accent-dark'),
-          light: withAlpha('accent-light'),
           // Button fill: darker than text accent in dark mode so white labels pass AA
           fill: withAlpha('accent-fill'),
         },
@@ -30,6 +29,16 @@ export default {
           DEFAULT: withAlpha('paper'),
           2: withAlpha('paper-2'),
         },
+        sign: {
+          DEFAULT: withAlpha('sign'),
+          ink: withAlpha('sign-ink'),
+        },
+        pv: {
+          bg: withAlpha('pv-bg'),
+          ink: withAlpha('pv-ink'),
+          brand: withAlpha('pv-brand'),
+          'on-brand': withAlpha('pv-on-brand'),
+        },
         // Projects section + footer: stay dark in both themes
         surface: {
           DEFAULT: withAlpha('surface'),
@@ -37,9 +46,6 @@ export default {
           3: withAlpha('surface-3'),
         },
         'on-surface': withAlpha('on-surface'),
-      },
-      letterSpacing: {
-        widest2: '0.12em',
       },
     },
   },
