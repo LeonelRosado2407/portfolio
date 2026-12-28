@@ -90,7 +90,84 @@
 .delay-480 { animation-delay: 0.48s; }
 .delay-610 { animation-delay: 0.61s; }
 
+/* Headline: the sign paint is brushed on once the text is in place */
+.sign-mark {
+  background-repeat: no-repeat;
+  animation: paint 0.9s 0.8s ease-out both;
+}
+
+@keyframes paint {
+  from { background-size: 0% 100%; }
+  to   { background-size: 100% 100%; }
+}
+
+/* Dark theme paints the letters themselves instead of the stroke */
+.dark .sign-mark {
+  background: linear-gradient(90deg, rgb(var(--sign)) 50%, rgb(var(--ink)) 50%) 100% 0 / 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: paint-text 0.9s 0.8s ease-out both;
+}
+
+@keyframes paint-text {
+  from { background-position: 100% 0; }
+  to   { background-position: 0 0; }
+}
+
+/* Lines that draw from left to right, and badges that pop in */
+.animate-draw {
+  transform-origin: left;
+  animation: draw 0.6s ease-out both;
+}
+
+.animate-pop {
+  animation: pop 0.5s cubic-bezier(0.3, 1.6, 0.5, 1) both;
+}
+
+@keyframes draw {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+
+@keyframes pop {
+  from { transform: scale(0); }
+  to   { transform: scale(1); }
+}
+
+/* Project cards slide in from alternate sides */
+.animate-in-left,
+.animate-in-right {
+  animation: slide-in 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.animate-in-left  { --from: -4rem; }
+.animate-in-right { --from: 4rem; }
+
+@keyframes slide-in {
+  from { opacity: 0; transform: translateX(var(--from)) scale(0.96); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* Reading progress under the nav, only where scroll-driven animations exist */
+.scroll-progress {
+  display: none;
+}
+
+@supports (animation-timeline: scroll()) {
+  .scroll-progress {
+    display: block;
+    transform-origin: left;
+    animation: draw linear both;
+    animation-timeline: scroll(root);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .scroll-progress {
+    display: none;
+  }
+
   html {
     scroll-behavior: auto;
   }

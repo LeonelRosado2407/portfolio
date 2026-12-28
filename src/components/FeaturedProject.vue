@@ -1,5 +1,6 @@
 <template>
-  <article :data-testid="`featured-${project.id}`"
+  <article ref="sectionRef" :data-testid="`featured-${project.id}`"
+           :class="isVisible ? (reverse ? 'animate-in-right' : 'animate-in-left') : 'opacity-0'"
            class="grid lg:grid-cols-[1.3fr_1fr] gap-8 lg:gap-12 items-center bg-surface-2 rounded-3xl p-5 md:p-10">
     <!-- Gallery -->
     <div class="min-w-0" :class="{ 'lg:order-2': reverse }">
@@ -48,6 +49,7 @@
 <script setup>
 import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { useReveal } from '../composables/useReveal'
 
 const props = defineProps({
   project: { type: Object, required: true },
@@ -55,6 +57,7 @@ const props = defineProps({
 })
 
 const { t } = useI18n()
+const { sectionRef, isVisible } = useReveal()
 const activeIndex = ref(0)
 const active = computed(() => props.project.images[activeIndex.value])
 </script>

@@ -17,6 +17,7 @@
     "preview": "Hola Leonel, quiero una página para mi negocio: {name} ({type})."
   },
   "hero": {
+    "photo_alt": "Foto de Leonel Rosado, con lentes, traje azul y corbata amarilla",
     "eyebrow": "Desarrollador web en Mérida · Freelance",
     "title": "Tu negocio,",
     "title_mark": "con su propia página.",

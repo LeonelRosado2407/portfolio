@@ -1,5 +1,6 @@
 <template>
   <nav class="fixed top-0 left-0 right-0 z-50 bg-paper/90 backdrop-blur-md border-b border-ink/10">
+    <span class="scroll-progress absolute left-0 -bottom-px w-full h-[3px] bg-sign" aria-hidden="true"></span>
     <div class="flex justify-between items-center gap-4 px-6 md:px-12 lg:px-16 py-4 md:py-5">
       <a href="#home" class="font-display font-extrabold text-lg tracking-tight text-ink">
         Leonel<span class="text-accent">.</span>

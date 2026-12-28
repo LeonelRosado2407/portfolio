@@ -1,14 +1,11 @@
 <template>
-  <section id="projects" ref="sectionRef" class="bg-surface text-on-surface px-6 md:px-12 lg:px-16 py-20 md:py-24">
+  <section id="projects" class="overflow-hidden bg-surface text-on-surface px-6 md:px-12 lg:px-16 py-20 md:py-24">
     <SectionHeading on-dark :label="t('projects.label')" :title="t('projects.title')" />
     <p class="-mt-6 mb-10 text-on-surface/70">{{ t('projects.intro') }}</p>
 
     <div class="flex flex-col gap-6">
-      <div v-for="(project, i) in featured" :key="project.id"
-           :class="isVisible ? 'animate-fade-up' : 'opacity-0'"
-           :style="{ animationDelay: `${i * 0.15}s` }">
-        <FeaturedProject :project="project" :reverse="i % 2 === 1" />
-      </div>
+      <FeaturedProject v-for="(project, i) in featured" :key="project.id"
+                       :project="project" :reverse="i % 2 === 1" />
     </div>
   </section>
 </template>
@@ -17,7 +14,6 @@
 import { useI18n } from 'vue-i18n'
 import FeaturedProject from './FeaturedProject.vue'
 import SectionHeading from './SectionHeading.vue'
-import { useReveal } from '../composables/useReveal'
 
 import torqueTurbo from '../assets/img/projects/torque/turbo.jpg'
 import torqueEspejo from '../assets/img/projects/torque/espejo.jpg'
@@ -38,7 +34,6 @@ import nexusDialog from '../assets/img/projects/nexus/dialog.jpg'
 import nexusMobile from '../assets/img/projects/nexus/mobile.jpg'
 
 const { t } = useI18n()
-const { sectionRef, isVisible } = useReveal()
 
 const desktop = { width: 1440, height: 900 }
 const mobile = { width: 780, height: 1688 }

@@ -32,6 +32,7 @@ Single-page freelance landing for local businesses (goal: get a WhatsApp message
 
 - Design tokens are CSS variables: `tailwind.config.js` maps each color to `rgb(var(--x) / <alpha-value>)` (so opacity modifiers like `border-ink/10` work), and `src/assets/css/style.css` defines the values in `:root` (light) and `.dark` (dark), outside `@layer` so Tailwind doesn't purge `.dark`. Tokens: `accent` / `accent-dark` / `accent-fill` (primary button background; darker than `accent` in dark mode so white labels pass AA), `sign` / `sign-ink` (sign yellow and the text on it), `ink` / `ink-2` / `ink-3`, `paper` / `paper-2`, `surface` / `surface-2` / `surface-3` / `on-surface` (stay dark in both themes: Projects and footer), and `pv-*`, set by the `.pv-<type>` classes for the sample sites in the hero phone. Never use raw hex values or `bg-[#…]`; add a token instead. Fonts: `font-display` is Bricolage Grotesque, `font-body` is Instrument Sans.
 - Dark mode: `darkMode: 'class'`. `src/composables/useTheme.js` owns the state (`localStorage.theme`, falls back to `prefers-color-scheme` and follows OS changes until the user picks a theme). An inline script in `index.html` applies the class before first paint and must stay in sync with `useTheme.js`. All `localStorage` access is wrapped in try/catch.
+- Scroll effects are CSS in `style.css`: painted headline, nav progress bar, drawn lines (services, process), popping step numbers and project cards that each reveal on their own.
 - `prefers-reduced-motion` is handled globally at the end of `style.css`.
 - `style.css` defines `.sign-mark` (headline highlight), `.animate-fade-up` and the stagger delays `.delay-100`, `.delay-220`, `.delay-350`. Section headings use `SectionHeading.vue`.
 - Scroll reveal: `useReveal()` returns `sectionRef` and `isVisible` (`threshold: 0` + `rootMargin`, because a ratio threshold is never reached by tall sections on mobile). List items use `opacity-0` until visible plus an inline `animationDelay`.
@@ -39,7 +40,8 @@ Single-page freelance landing for local businesses (goal: get a WhatsApp message
 
 ### Hero preview, WhatsApp, projects, CV and contact form
 
-- `SitePreview.vue` is the hero's live mockup: business name + type → phone sketch → prefilled WhatsApp link. A new type needs an entry in `TYPES`, `preview.types.<id>` in both locales and a `.pv-<id>` theme.
+- The hero shows the photo sticker (`src/assets/img/hero/sticker.webp`, cut-out with the white border baked in) to the right of the text. `HeroPhoto.vue` animates it (CSS only): spin on load, then a short shake; hover repeats the shake.
+- `SitePreview.vue` (currently not used by any section) is a live mockup: business name + type → phone sketch → prefilled WhatsApp link. A new type needs an entry in `TYPES`, `preview.types.<id>` in both locales and a `.pv-<id>` theme.
 - The WhatsApp number lives in `composables/useWhatsApp.js`.
 - `ProjectsSection.vue` holds the project data (rendered with `FeaturedProject.vue`; shape: `id, title, wip?, desc(), highlights[], images[{ src, alt(), width, height }], demo`). `wip` shows the "in development" badge; Torque has it until it is finished. Screenshots live in `src/assets/img/projects/<project>/`. No invented clients or testimonials: fictional demos are labelled as such.
 - CVs are static files in `public/cv/leonel-rosado-cv-{en,es}.pdf`; `useCvLink()` picks one by locale.

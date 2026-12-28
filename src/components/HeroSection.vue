@@ -25,14 +25,14 @@
     </div>
 
     <div class="animate-fade-up delay-220 flex items-center bg-paper-2 px-6 md:px-12 py-10">
-      <SitePreview />
+      <HeroPhoto />
     </div>
   </section>
 </template>
 
 <script setup>
 import { useI18n } from 'vue-i18n'
-import SitePreview from './SitePreview.vue'
+import HeroPhoto from './HeroPhoto.vue'
 import { whatsappLink } from '../composables/useWhatsApp'
 
 const { t } = useI18n()

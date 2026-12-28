@@ -17,6 +17,7 @@
     "preview": "Hi Leonel, I want a website for my business: {name} ({type})."
   },
   "hero": {
+    "photo_alt": "Photo of Leonel Rosado wearing glasses, a navy suit and a yellow tie",
     "eyebrow": "Web developer in Mérida · Freelance",
     "title": "Your business,",
     "title_mark": "with its own website.",
