@@ -84,7 +84,7 @@ const onKeydown = (event) => {
 }
 
 watch(locale, (value) => {
-  document.documentElement.lang = value
+  if (typeof document !== 'undefined') document.documentElement.lang = value
 }, { immediate: true })
 
 const links = [

@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ```bash
 npm run dev      # Vite dev server
-npm run build    # production build to dist/
+npm run build    # production build to dist/, then pre-renders the Spanish HTML into it
 npm run preview  # serve the production build
 ```
 
@@ -15,6 +15,11 @@ There is no test runner, linter, or formatter configured.
 ## Architecture
 
 Single-page freelance landing for local businesses (goal: get a WhatsApp message): Vue 3 (`<script setup>`, plain JavaScript, no TypeScript), Vite 5, Tailwind CSS 3, deployed on Vercel at https://leonelrosado.dev. Analytics uses `inject()` from `@vercel/analytics` in `main.js` (not the `/vue` component, which imports `vue-router` and breaks the build). There is no router or state store: `App.vue` stacks the sections in order (Hero → Projects → Services → Process → About → Contact), and navigation uses anchor links (`#projects`, `#services`, `#process`, `#contact`) with CSS smooth scrolling. `section[id]` has `scroll-margin-top` so headings clear the fixed nav.
+
+### SEO
+
+- `npm run build` also builds `src/entry-server.js`, and `scripts/prerender.mjs` injects the rendered HTML into `dist/index.html`. The client still uses `createApp` (no hydration). Code that runs in `setup` must not touch `window`, `document` or `localStorage` without a guard, or the build fails.
+- Title, description, social tags and the `ProfessionalService` JSON-LD are static in `index.html`; keep phone, services and city in step with the page. `public/robots.txt` and `public/sitemap.xml` are hand-written.
 
 ### i18n (all user-facing copy)
 

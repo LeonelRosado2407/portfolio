@@ -32,7 +32,8 @@ function apply(dark) {
 }
 
 export function useTheme() {
-  if (!initialized) {
+  // No window while pre-rendering at build time
+  if (!initialized && typeof window !== 'undefined') {
     initialized = true
     const media = window.matchMedia('(prefers-color-scheme: dark)')
     const stored = readStored()
